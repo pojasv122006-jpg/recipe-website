@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Recipes – Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <a href="index.html" class="nav-logo">Delicious<span>Recipes</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="recipe1.html">Pasta</a></li>
+            <li><a href="recipe2.html">Butter Chicken</a></li>
+            <li><a href="recipe3.html">Chocolate Cake</a></li>
+            <li><a href="recipe4.html">Caesar Salad</a></li>
+            <li><a href="recipe5.html">Biryani</a></li>
+            <li><a href="recipe6.html">Pancakes</a></li>
+        </ul>
+        <div class="nav-toggle" id="navToggle" onclick="document.getElementById('navLinks').classList.toggle('open')">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<section class="hero">
+    <img src="images/hero_bg.jpg" alt="Delicious food background" class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <span class="hero-tag">&#127869; Handcrafted Recipes</span>
+        <h1 class="hero-title">Cook Something <span>Extraordinary</span> Today</h1>
+        <p class="hero-desc">Explore a curated collection of mouthwatering recipes from around the world. Simple ingredients, unforgettable flavours.</p>
+        <a href="#featured" class="btn btn-primary">Browse Recipes</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+    </div>
+</section>
+
+<section class="section" id="featured">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">&#127868; Featured Recipes</span>
+            <h2 class="section-title">Pick Your Next Favourite Dish</h2>
+            <p class="section-subtitle">From rich curries to light salads, find the perfect recipe for any occasion.</p>
+        </div>
+
+        <div class="search-bar-wrapper">
+            <input type="text" class="search-bar" placeholder="Search recipes, ingredients...">
+            <span class="search-icon">&#128269;</span>
+        </div>
+
+        <div class="categories-strip">
+            <button class="cat-btn active">All</button>
+            <button class="cat-btn">&#127804; Vegetarian</button>
+            <button class="cat-btn">&#127831; Non-Veg</button>
+            <button class="cat-btn">&#127856; Desserts</button>
+            <button class="cat-btn">&#127849; Breakfast</button>
+        </div>
+
+        <div class="recipes-grid">
+
+            <div class="recipe-card">
+                <div class="card-img-wrap">
+                    <img src="images/pasta.jpg" alt="Spaghetti Carbonara">
+                    <span class="card-badge">Non-Veg</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-meta">
+                        <span class="meta-item">&#9200; 30 min</span>
+                        <span class="meta-item">&#128101; Serves 2</span>
+                    </div>
+                    <h3 class="card-title">Spaghetti Carbonara</h3>
+                    <p class="card-desc">A classic Roman pasta with silky egg sauce, crispy pancetta and a generous dusting of Pecorino Romano.</p>
+                    <div class="card-footer">
+                        <span class="diff-badge diff-medium">Medium</span>
+                        <a href="recipe1.html" class="card-link">View Recipe &#8594;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card">
+                <div class="card-img-wrap">
+                    <img src="images/butter_chicken.jpg" alt="Butter Chicken">
+                    <span class="card-badge">Non-Veg</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-meta">
+                        <span class="meta-item">&#9200; 50 min</span>
+                        <span class="meta-item">&#128101; Serves 4</span>
+                    </div>
+                    <h3 class="card-title">Butter Chicken</h3>
+                    <p class="card-desc">Tender chicken pieces simmered in a rich, creamy tomato-butter gravy with warm Indian spices.</p>
+                    <div class="card-footer">
+                        <span class="diff-badge diff-medium">Medium</span>
+                        <a href="recipe2.html" class="card-link">View Recipe &#8594;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card">
+                <div class="card-img-wrap">
+                    <img src="images/chocolate_cake.jpg" alt="Chocolate Cake">
+                    <span class="card-badge dessert">Dessert</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-meta">
+                        <span class="meta-item">&#9200; 60 min</span>
+                        <span class="meta-item">&#128101; Serves 8</span>
+                    </div>
+                    <h3 class="card-title">Chocolate Fudge Cake</h3>
+                    <p class="card-desc">An indulgent, moist chocolate layer cake with velvety ganache frosting and a molten fudge centre.</p>
+                    <div class="card-footer">
+                        <span class="diff-badge diff-medium">Medium</span>
+                        <a href="recipe3.html" class="card-link">View Recipe &#8594;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card">
+                <div class="card-img-wrap">
+                    <img src="images/caesar_salad.jpg" alt="Caesar Salad">
+                    <span class="card-badge veg">Vegetarian</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-meta">
+                        <span class="meta-item">&#9200; 15 min</span>
+                        <span class="meta-item">&#128101; Serves 2</span>
+                    </div>
+                    <h3 class="card-title">Classic Caesar Salad</h3>
+                    <p class="card-desc">Crisp romaine lettuce tossed in a tangy homemade Caesar dressing with golden croutons and Parmesan shavings.</p>
+                    <div class="card-footer">
+                        <span class="diff-badge diff-easy">Easy</span>
+                        <a href="recipe4.html" class="card-link">View Recipe &#8594;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card">
+                <div class="card-img-wrap">
+                    <img src="images/biryani.jpg" alt="Chicken Biryani">
+                    <span class="card-badge">Non-Veg</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-meta">
+                        <span class="meta-item">&#9200; 90 min</span>
+                        <span class="meta-item">&#128101; Serves 6</span>
+                    </div>
+                    <h3 class="card-title">Chicken Biryani</h3>
+                    <p class="card-desc">Fragrant basmati rice layered with spiced chicken, caramelised onions, saffron and fresh herbs. A feast for the senses.</p>
+                    <div class="card-footer">
+                        <span class="diff-badge diff-hard">Hard</span>
+                        <a href="recipe5.html" class="card-link">View Recipe &#8594;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-card">
+                <div class="card-img-wrap">
+                    <img src="images/pancakes.jpg" alt="Fluffy Pancakes">
+                    <span class="card-badge veg">Vegetarian</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-meta">
+                        <span class="meta-item">&#9200; 20 min</span>
+                        <span class="meta-item">&#128101; Serves 4</span>
+                    </div>
+                    <h3 class="card-title">Fluffy American Pancakes</h3>
+                    <p class="card-desc">Thick, cloud-like pancakes with a golden exterior and soft, pillowy interior – perfect with maple syrup.</p>
+                    <div class="card-footer">
+                        <span class="diff-badge diff-easy">Easy</span>
+                        <a href="recipe6.html" class="card-link">View Recipe &#8594;</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="intro-section" id="about">
+    <div class="container">
+        <div class="intro-grid">
+            <div class="intro-text">
+                <span class="section-label" style="color:var(--accent-light)">&#9995; About Us</span>
+                <h2>Food is Our <span>Passion</span> & Purpose</h2>
+                <p>Welcome to Delicious Recipes – your go-to destination for simple, flavour-packed dishes that anyone can cook at home. Whether you are a beginner or a seasoned chef, our recipes are crafted with clarity and care.</p>
+                <p>Each recipe has been tested, refined and written with love to ensure the best possible results in your kitchen.</p>
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="feature-icon">&#128209;</div>
+                        <div class="feature-text">
+                            <h4>Step-by-Step Guidance</h4>
+                            <p>Clear, easy-to-follow instructions for every skill level.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">&#127807;</div>
+                        <div class="feature-text">
+                            <h4>Fresh Ingredients</h4>
+                            <p>Recipes built around wholesome, everyday ingredients.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">&#127758;</div>
+                        <div class="feature-text">
+                            <h4>World Cuisine</h4>
+                            <p>Explore flavours from Italy, India, France and beyond.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-num">6+</div>
+                    <div class="stat-label">Recipes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">3</div>
+                    <div class="stat-label">Cuisines</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">100%</div>
+                    <div class="stat-label">Tested</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">&#9733;4.9</div>
+                    <div class="stat-label">Avg Rating</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Delicious<span>Recipes</span></h3>
+                <p>A passion project celebrating the joy of cooking. Simple recipes, extraordinary results, every single time.</p>
+                <div class="footer-contact">
+                    <a href="mailto:pojasv122006@gmail.com">&#9993; pojasv122006@gmail.com</a>
+                    <a href="tel:6307944840">&#128222; 6307944840</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Recipes</h4>
+                <ul>
+                    <li><a href="recipe1.html">Spaghetti Carbonara</a></li>
+                    <li><a href="recipe2.html">Butter Chicken</a></li>
+                    <li><a href="recipe3.html">Chocolate Cake</a></li>
+                    <li><a href="recipe4.html">Caesar Salad</a></li>
+                    <li><a href="recipe5.html">Chicken Biryani</a></li>
+                    <li><a href="recipe6.html">Fluffy Pancakes</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="index.html">&#127804; Vegetarian</a></li>
+                    <li><a href="index.html">&#127831; Non-Veg</a></li>
+                    <li><a href="index.html">&#127856; Desserts</a></li>
+                    <li><a href="index.html">&#127849; Breakfast</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 DeliciousRecipes. Made with &#10084; by <span class="footer-author">Ojasv Pandey</span></p>
+            <p>All recipes curated with care.</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
